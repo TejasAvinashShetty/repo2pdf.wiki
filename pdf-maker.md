@@ -27,3 +27,6 @@
      - manufacture path to pdf and name from 'repository_member_path_list'
        for example setup.py ---> setup_py.pdf
      - give both of these as above to the interface and we are done
+
+--------
+Back to [Home](https://github.com/TejasAvinashShetty/repo2pdf/wiki)
