@@ -1,22 +1,8 @@
 Welcome to the repo2pdf wiki!
-Roughly, I intend to build the project in the following way.
-1. git clone the desired repo.
-2. Use the path maker to make the paths
-Once, the paths are made by path maker,
-- make a folder "repo_name_pdf"
-- Make a similar folder structure as in the repo
-- Use wkhtml2pdf to make the pdfs from each file
-- save the resulting  pdf file in a simlar way as it's original avatar
-"i.e. in the same relative path as the original code file but in the
- path begining from 'repo_name_pdf' instead of 'repo_name'"
--1. Accept the data from path_maker.
- 0. Make a folder 'pdf' (make only if it does not already exist.)
-    and do all saving of pdfs in 'pdf'
- 1. Folder_structure_maker using repo_folder_levelled_dict
- 2. Interface to wkhtml2pdf (accept url, path to pdf, name of pdf)
-    to produce pdf
- 3. Use the above interface
-     - to supply url from 'repository_member_path_list'
-     - manufacture path to pdf and name from 'repository_member_path_list'
-       for example setup.py ---> setup_py.pdf
-     - give both of these as above to the interface and we are done
+Roughly, the code works in the following way.
+1. Git clone the desired repo locally.
+2. [path maker](https://github.com/TejasAvinashShetty/repo2pdf/wiki/path-maker) makes the paths.
+3. [pdf maker](https://github.com/TejasAvinashShetty/repo2pdf/wiki/pdf-maker)
+    - Make a folder 'pdf' (make it only if it does not already exist.)
+    - Make a sub-folder inside the 'pdf' folder with the same name as the repository
+    - Make the pdfs (in this sub-folder) just where you would expect the original file to be.
