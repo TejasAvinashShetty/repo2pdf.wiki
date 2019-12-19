@@ -27,3 +27,5 @@ Now you are left with
 - paths to all the files (sorted level-wise)
 - paths to all the folders  (sorted level-wise)
 - all the folder contents  (sorted level-wise)
+
+Back to [Home](https://github.com/TejasAvinashShetty/repo2pdf/wiki)
